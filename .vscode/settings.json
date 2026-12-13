@@ -1,6 +1,10 @@
 {
   // updated 2026-06-24 04:19
   // https://github.com/antfu/vscode-file-nesting-config
+  // Tailwind 4 的 @plugin / @theme 等 at-rule 由构建工具处理，交由 CSS 校验器忽略
+  "css.lint.unknownAtRules": "ignore",
+  // 让内置 CSS 语言服务识别 Tailwind at-rule（如 @plugin），消除"未知的 @ 规则"
+  "css.customData": [".vscode/tailwind-css-data.json"],
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.expand": false,
   "explorer.fileNesting.patterns": {

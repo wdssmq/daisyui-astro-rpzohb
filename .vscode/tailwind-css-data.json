@@ -1,0 +1,55 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@tailwind",
+      "description": "插入 Tailwind 生成的样式层。",
+      "syntax": "@tailwind base | components | utilities"
+    },
+    {
+      "name": "@apply",
+      "description": "内联应用工具类。",
+      "syntax": "@apply <utility-classes>"
+    },
+    {
+      "name": "@plugin",
+      "description": "加载 Tailwind CSS 插件。",
+      "syntax": "@plugin \"<plugin-name>\""
+    },
+    {
+      "name": "@theme",
+      "description": "定义主题变量。",
+      "syntax": "@theme { ... }"
+    },
+    {
+      "name": "@custom-variant",
+      "description": "定义自定义变体。",
+      "syntax": "@custom-variant <name> (&:is(...))"
+    },
+    {
+      "name": "@utility",
+      "description": "定义自定义工具类。",
+      "syntax": "@utility <name> { ... }"
+    },
+    {
+      "name": "@variant",
+      "description": "对嵌套规则应用变体。",
+      "syntax": "@variant <name> { ... }"
+    },
+    {
+      "name": "@source",
+      "description": "添加类名扫描路径。",
+      "syntax": "@source \"<path>\""
+    },
+    {
+      "name": "@reference",
+      "description": "引用其他样式表中的主题。",
+      "syntax": "@reference \"<path>\""
+    },
+    {
+      "name": "@config",
+      "description": "加载旧版 JavaScript 配置。",
+      "syntax": "@config \"<path>\""
+    }
+  ]
+}
